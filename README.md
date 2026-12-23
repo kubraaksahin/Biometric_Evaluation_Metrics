@@ -1,4 +1,4 @@
-# Biometric_Systems_ODEV1
+# Biometric_Systems
 Calculating FAR, FRR, Threshold, and ERR.
 
 
