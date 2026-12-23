@@ -31,7 +31,7 @@ Betik çalıştırıldığında aşağıdaki dosyalar oluşturulur:
 pip install numpy matplotlib
 
 
-##--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 # Biometric_Systems
 Calculating FAR, FRR, Threshold, and ERR.
