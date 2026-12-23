@@ -1,3 +1,38 @@
+# 🔐 Biyometrik Sistem Değerlendirme (FAR, FRR, Eşik ve EER)
+
+Önceden eğitilmiş bir özellik çıkarıcı (feature extractor) modelinden elde edilen **10 × 110 × 6** boyutlu biyometrik özellik vektörleri üzerinde; **Genuine / Imposter** skor dağılımlarını, **FAR**, **FRR**, **EER** ve **FRR vs. FAR** analizlerini üreten Python betiği.
+
+## 📌 Proje Özeti
+
+- **Veri Kaynağı:** Önceden eğitilmiş modelle çıkarılmış 6 elemanlı özellik vektörleri (`Features.npz` / `Features.npy`, `(10, 110, 6)` şekli).
+- **Kişi Filtresi:** İlk **100 kişi** (`[:, :100, :]`) kullanılır; son 10 kişi değerlendirmeye dahil edilmez.
+- **Normalizasyon:** Tüm özellik vektörleri global Min-Max normalizasyonu ile `[0, 1]` aralığına çekilir.
+- **Karşılaştırıcı (Matcher):** İki vektör arasındaki Öklid mesafesi ($d = \Vert{}a - b\Vert{}_2$) hesaplanır ve benzerlik skoru $S = \frac{1}{1 + d}$ formülüyle üretilir.
+- **Kombinasyon Sayıları (100 kişi, 10 zaman):**
+  - **Genuine skorlar:** $100 \times \binom{10}{2} = 4.500$
+  - **Imposter skorlar:** $\binom{100}{2} \times 10 \times 10 = 495.000$
+
+## ✨ Çıktılar ve Grafikler
+
+Betik çalıştırıldığında aşağıdaki dosyalar oluşturulur:
+
+- `score_distributions.png`: Genuine ve Imposter skor yoğunluk histogramları (`density=True`).
+- `far_frr_eer_vs_threshold.png`: Eşik değerine göre FAR, FRR ve EER kesişim noktası.
+- `frr_vs_far.png`: FRR değerinin FAR'a göre değişimi ve EER işaretlemesi.
+- `computed_scores.npz`: `genuine`, `imposter`, `thresholds`, `FAR`, `FRR`, `EER` ve `EER_threshold` dizilerinin sıkıştırılmış kaydı.
+
+## 🛠️ Gereksinimler
+
+- Python 3.x
+- `numpy`
+- `matplotlib`
+
+```bash
+pip install numpy matplotlib
+
+
+##--------------------------------------------------------------------------------------------------------------------------------------------
+
 # Biometric_Systems
 Calculating FAR, FRR, Threshold, and ERR.
 
