@@ -29,7 +29,9 @@ Betik çalıştırıldığında aşağıdaki dosyalar oluşturulur:
 
 ```bash
 pip install numpy matplotlib
+```
 
+```text
 # Biometric_Systems
 Calculating FAR, FRR, Threshold, and ERR.
 
@@ -64,3 +66,4 @@ Eşik değerlerine karşı Yanlış Ret Oranı (False Reject Rate) – FRR hesap
 Eşit Hata Oranı (Equal Error Rate) – EER değerini hesaplayın.  
 Eşik değerlerine karşı FAR ile FRR değerlerinin değişimi ve ERR değerini aynı çizimde gösterin.  
 FAR değerlerine karşı FRR değerlerinin değişimini çizim üzerinde gösterin.
+```
