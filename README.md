@@ -30,9 +30,6 @@ Betik çalıştırıldığında aşağıdaki dosyalar oluşturulur:
 ```bash
 pip install numpy matplotlib
 
-
-
-
 # Biometric_Systems
 Calculating FAR, FRR, Threshold, and ERR.
 
@@ -62,8 +59,8 @@ Hesaplanabilecek tüm muhtemel sahteci skor (Imposter Score) hesaplarını yapı
 (Imposter Score Distribution) elde edin. 
 Sahteci skor dağılımını (Imposter Score Distribution) ve gerçek skor dağılımını (Genuine Score 
 Distribution) aynı çizim üzerinde gösterin. 
-Eşik değerlerine karşı Yanlış Kabul Oranı (False Acceptance Rate) – FAR hesaplamalarını yapın. 
-Eşik değerlerine karşı Yanlış Ret Oranı (False Reject Rate) – FRR hesaplamalarını yapın. 
-Eşit Hata Oranı (Equal Error Rate) – EER değerini hesaplayın. 
-Eşik değerlerine karşı FAR ile FRR değerlerinin değişimi ve ERR değerini aynı çizimde gösterin. 
+Eşik değerlerine karşı Yanlış Kabul Oranı (False Acceptance Rate) – FAR hesaplamalarını yapın.  
+Eşik değerlerine karşı Yanlış Ret Oranı (False Reject Rate) – FRR hesaplamalarını yapın.  
+Eşit Hata Oranı (Equal Error Rate) – EER değerini hesaplayın.  
+Eşik değerlerine karşı FAR ile FRR değerlerinin değişimi ve ERR değerini aynı çizimde gösterin.  
 FAR değerlerine karşı FRR değerlerinin değişimini çizim üzerinde gösterin.
